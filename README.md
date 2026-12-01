@@ -38,16 +38,16 @@ The actual pages are in [`src/pages/`](/src/pages/) and are mostly Markdown/MDX.
 
 ### Node version
 
-The repo ships an [`.nvmrc`](./.nvmrc), so with
+Astro requires Node.js 22.23.4 or newer. The repo ships an [`.nvmrc`](./.nvmrc), so with
 [nvm](https://github.com/nvm-sh/nvm) installed you can pick the right version automatically:
 
 ```sh
-nvm install   # first time only – installs the version from .nvmrc
+nvm install   # install the latest release in the Node 22 series
 nvm use       # switch the current shell to it
 ```
 
-If `npm run build` fails with `Node.js vXX is not supported by Astro!`, you are on an
-older version – run `nvm use` and try again.
+If `npm run build` fails with `Node.js vXX is not supported by Astro!`, run
+`nvm install` to update Node and try again.
 
 ### Commands
 
