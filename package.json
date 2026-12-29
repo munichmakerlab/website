@@ -12,31 +12,31 @@
     "format:fix": "prettier --write ."
   },
   "dependencies": {
-    "@astrojs/markdoc": "^2.1.5",
-    "@astrojs/mdx": "^8.1.6",
-    "@astrojs/node": "^11.1.14",
-    "@astrojs/vue": "^7.1.6",
-    "@fullcalendar/core": "^6.1.20",
-    "@fullcalendar/daygrid": "^6.1.20",
-    "@fullcalendar/icalendar": "^6.1.20",
-    "@fullcalendar/list": "^6.1.20",
-    "@fullcalendar/vue3": "^6.1.20",
+    "@astrojs/markdoc": "^2.1.7",
+    "@astrojs/mdx": "^8.2.1",
+    "@astrojs/node": "^11.2.3",
+    "@astrojs/vue": "^7.1.7",
+    "@fullcalendar/core": "^6.1.22",
+    "@fullcalendar/daygrid": "^6.1.22",
+    "@fullcalendar/icalendar": "^6.1.22",
+    "@fullcalendar/list": "^6.1.22",
+    "@fullcalendar/vue3": "^6.1.22",
     "@iconify-json/mdi": "^1.2.3",
-    "astro": "^7.4.13",
+    "astro": "^7.5.4",
     "astro-icon": "^1.2.0",
     "photoswipe": "^5.4.4",
-    "prettier": "^3.8.3",
-    "prettier-plugin-astro": "^0.14.1",
-    "vue": "^3.5.33"
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "vue": "^3.5.48"
   },
   "devDependencies": {
-    "@astrojs/sitemap": "^3.7.3",
+    "@astrojs/sitemap": "^3.7.8",
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.2.1",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-astro": "^1.7.0",
-    "eslint-plugin-vue": "^10.9.0",
-    "globals": "^17.5.0",
-    "typescript-eslint": "^8.59.1"
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "eslint-plugin-vue": "^10.14.0",
+    "globals": "^17.15.1",
+    "typescript-eslint": "^8.79.0"
   }
 }
