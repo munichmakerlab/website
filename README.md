@@ -38,11 +38,11 @@ The actual pages are in [`src/pages/`](/src/pages/) and are mostly Markdown/MDX.
 
 ### Node version
 
-Astro requires Node.js 22.23.4 or newer. The repo ships an [`.nvmrc`](./.nvmrc), so with
+This project uses Node.js 26 LTS. The repo ships an [`.nvmrc`](./.nvmrc), so with
 [nvm](https://github.com/nvm-sh/nvm) installed you can pick the right version automatically:
 
 ```sh
-nvm install   # install the latest release in the Node 22 series
+nvm install   # install the latest release in the Node 26 series
 nvm use       # switch the current shell to it
 ```
 

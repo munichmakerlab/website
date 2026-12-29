@@ -1,4 +1,4 @@
-FROM node:lts AS runtime
+FROM node:26 AS runtime
 WORKDIR /app
 
 COPY . .
